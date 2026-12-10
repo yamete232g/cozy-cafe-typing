@@ -1,0 +1,10 @@
+{
+  "name": "cozy-cafe-typing",
+  "version": "1.0.0",
+  "description": "Brew & Type — A cozy café typing game with falling tasks, rainbow words, customizable café ambience, character outfits, and special skills.",
+  "type": "module",
+  "scripts": {
+    "dev": "node server.mjs",
+    "start": "node server.mjs"
+  }
+}
